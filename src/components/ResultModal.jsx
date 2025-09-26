@@ -37,7 +37,7 @@ function ResultModal({ targetTime, ref, remainingTime, onReset }) {
         <button>Close</button>
       </form>
     </dialog>,
-    document.getElementById("id")
+    document.getElementById("modal")
   );
 }
 
